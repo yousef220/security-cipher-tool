@@ -34,13 +34,13 @@ To run the tests: `python test_ciphers.py` (prints the table) or `python -m unit
 
 ## The algorithms
 
-| | Affine cipher (lecture 4) | Vigenère cipher (lecture 5) |
+| | Affine cipher | Vigenère cipher |
 |---|---|---|
 | Encrypt | C = (a × P + b) mod 26 | C = (P + K) mod 26 |
 | Decrypt | P = a⁻¹ × (C − b) mod 26 | P = (C − K) mod 26 |
 | Key | Two numbers (a, b) | One word of English letters |
 | Key rule | a coprime with 26: 1, 3, 5, 7, 9, 11, 15, 17, 19, 21, 23, 25. b from 0 to 25 | Letters only, not empty, no spaces |
-| Example | HELLO with (5, 8) gives RCLLA | ATTACKATDAWN with LEMON gives LXFOPVEFRNHR |
+| Example | CYBER with (5, 8) gives SYNCP | MEETATNOON with CAIRO gives OEMKOVNWFB |
 
 Letters keep their case. Spaces, digits and punctuation pass through unchanged.
 
@@ -55,7 +55,7 @@ Letters keep their case. Spaces, digits and punctuation pass through unchanged.
 
 ## Tests
 
-26 cases: 14 for Affine and 12 for Vigenère. Each algorithm covers normal encryption, decryption back to the original, different keys, empty input and invalid keys. **All 26 pass.** The expected values were calculated by hand or taken from the lecture examples.
+26 cases: 14 for Affine and 12 for Vigenère. Each algorithm covers normal encryption, decryption back to the original, different keys, empty input and invalid keys. **All 26 pass.** The expected values were calculated by hand and checked with a separate calculation.
 
 The JavaScript version was cross-checked against the Python program on the 26 named cases plus 800 random cases (valid and invalid keys, symbols, tabs, non-English letters). Result: 0 differences, including identical error messages. You can run all 26 tests in the browser from the live page.
 

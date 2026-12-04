@@ -4,13 +4,13 @@ Encryption & Decryption Application
 
 Algorithms implemented
 ----------------------
-1) Affine cipher (lecture 4)
+1) Affine cipher
        E(x) = (a * x + b) mod 26
        D(y) = a^-1 * (y - b) mod 26
    The key is the pair (a, b).  "a" must be coprime with 26, otherwise the
    cipher cannot be reversed, so the program refuses it.
 
-2) Vigenere cipher (lecture 5)
+2) Vigenere cipher
        E(x) = (x + k) mod 26
        D(y) = (y - k) mod 26
    The key is a word.  Each letter of the word is a Caesar shift, and the
@@ -128,13 +128,13 @@ def validate_vigenere_key(key_text):
     key = str(key_text).strip()
 
     if not key:
-        raise CipherError("The keyword is empty. Enter a word such as LEMON.")
+        raise CipherError("The keyword is empty. Enter a word such as CAIRO.")
 
     for ch in key:
         if ch == " ":
             raise CipherError(
                 "The keyword must not contain spaces.\n"
-                "Use a single word, for example LEMON."
+                "Use a single word, for example CAIRO."
             )
         if not is_letter(ch):
             raise CipherError(
@@ -183,7 +183,7 @@ def _vigenere(text, key, decrypt=False):
     """Shared implementation of the Vigenere cipher."""
     key = str(key).upper()
     if not key:
-        raise CipherError("The keyword is empty. Enter a word such as LEMON.")
+        raise CipherError("The keyword is empty. Enter a word such as CAIRO.")
     shifts = [letter_index(ch) for ch in key]
     result = []
     i = 0  # position inside the key, advanced only on letters
@@ -258,7 +258,7 @@ class CipherApp(tk.Tk):
     )
     VIGENERE_INFO = (
         "Vigenere cipher:  C = (P + K) mod 26\n"
-        "Key = one word of English letters (for example LEMON). "
+        "Key = one word of English letters (for example CAIRO). "
         "The word repeats along the message."
     )
 
@@ -382,7 +382,7 @@ class CipherApp(tk.Tk):
         self.entry_key = ttk.Entry(self.vigenere_frame, width=24, font=self.f_body)
         self.entry_key.pack(side="left", padx=(4, 18))
         tk.Label(
-            self.vigenere_frame, text="example:  LEMON",
+            self.vigenere_frame, text="example:  CAIRO",
             bg=CARD, fg=MUTED, font=self.f_small,
         ).pack(side="left")
 
@@ -617,8 +617,8 @@ class CipherApp(tk.Tk):
             sample = "Information Security"
         else:
             self.entry_key.delete(0, "end")
-            self.entry_key.insert(0, "LEMON")
-            sample = "Attack at dawn!"
+            self.entry_key.insert(0, "CAIRO")
+            sample = "Meet me at the gate!"
         self.txt_input.delete("1.0", "end")
         self.txt_input.insert("1.0", sample)
         self._update_counter()

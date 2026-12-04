@@ -3,30 +3,30 @@ window.PY_CASES=[
   "id": "A1",
   "algorithm": "Affine",
   "title": "Encrypt normal text",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "5",
    "8"
   ],
   "op": "encrypt",
-  "expected": "RCLLA",
+  "expected": "SYNCP",
   "expect_error": null,
-  "actual": "RCLLA",
+  "actual": "SYNCP",
   "passed": true
  },
  {
   "id": "A2",
   "algorithm": "Affine",
   "title": "Decrypt and recover the original text",
-  "text": "RCLLA",
+  "text": "SYNCP",
   "key": [
    "5",
    "8"
   ],
   "op": "decrypt",
-  "expected": "HELLO",
+  "expected": "CYBER",
   "expect_error": null,
-  "actual": "HELLO",
+  "actual": "CYBER",
   "passed": true
  },
  {
@@ -63,15 +63,15 @@ window.PY_CASES=[
   "id": "A5",
   "algorithm": "Affine",
   "title": "Keep the case and the punctuation",
-  "text": "Hello, World!",
+  "text": "Meet me at 9 pm, Cairo!",
   "key": [
    "5",
    "8"
   ],
   "op": "encrypt",
-  "expected": "Rclla, Oaplx!",
+  "expected": "Qccz qc iz 9 fq, Siwpa!",
   "expect_error": null,
-  "actual": "Rclla, Oaplx!",
+  "actual": "Qccz qc iz 9 fq, Siwpa!",
   "passed": true
  },
  {
@@ -123,7 +123,7 @@ window.PY_CASES=[
   "id": "A9",
   "algorithm": "Affine",
   "title": "Key a=2 is rejected (not coprime with 26)",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "2",
    "8"
@@ -138,7 +138,7 @@ window.PY_CASES=[
   "id": "A10",
   "algorithm": "Affine",
   "title": "Key a=13 is rejected (not coprime with 26)",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "13",
    "8"
@@ -153,7 +153,7 @@ window.PY_CASES=[
   "id": "A11",
   "algorithm": "Affine",
   "title": "Key b=30 is rejected (outside 0-25)",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "5",
    "30"
@@ -168,7 +168,7 @@ window.PY_CASES=[
   "id": "A12",
   "algorithm": "Affine",
   "title": "Non numeric key is rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "x",
    "8"
@@ -183,7 +183,7 @@ window.PY_CASES=[
   "id": "A13",
   "algorithm": "Affine",
   "title": "Empty key fields are rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "",
    ""
@@ -198,7 +198,7 @@ window.PY_CASES=[
   "id": "A14",
   "algorithm": "Affine",
   "title": "Key a=31 is rejected (outside 0-25)",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": [
    "31",
    "8"
@@ -212,37 +212,37 @@ window.PY_CASES=[
  {
   "id": "V1",
   "algorithm": "Vigenere",
-  "title": "Lecture example: keyword 'deceptive'",
-  "text": "wearediscoveredsaveyourself",
-  "key": "deceptive",
+  "title": "Encrypt a short message with the key CAIRO",
+  "text": "MEETATNOON",
+  "key": "CAIRO",
   "op": "encrypt",
-  "expected": "zicvtwqngrzgvtwavzhcqyglmgj",
+  "expected": "OEMKOVNWFB",
   "expect_error": null,
-  "actual": "zicvtwqngrzgvtwavzhcqyglmgj",
+  "actual": "OEMKOVNWFB",
   "passed": true
  },
  {
   "id": "V2",
   "algorithm": "Vigenere",
-  "title": "Decrypt the lecture example and recover the text",
-  "text": "zicvtwqngrzgvtwavzhcqyglmgj",
-  "key": "deceptive",
+  "title": "Decrypt it and recover the message",
+  "text": "OEMKOVNWFB",
+  "key": "CAIRO",
   "op": "decrypt",
-  "expected": "wearediscoveredsaveyourself",
+  "expected": "MEETATNOON",
   "expect_error": null,
-  "actual": "wearediscoveredsaveyourself",
+  "actual": "MEETATNOON",
   "passed": true
  },
  {
   "id": "V3",
   "algorithm": "Vigenere",
-  "title": "Encrypt with a different key (LEMON)",
-  "text": "ATTACKATDAWN",
-  "key": "LEMON",
+  "title": "Encrypt with a different key (NILE)",
+  "text": "SENDTHEFILES",
+  "key": "NILE",
   "op": "encrypt",
-  "expected": "LXFOPVEFRNHR",
+  "expected": "FMYHGPPJVTPW",
   "expect_error": null,
-  "actual": "LXFOPVEFRNHR",
+  "actual": "FMYHGPPJVTPW",
   "passed": true
  },
  {
@@ -286,7 +286,7 @@ window.PY_CASES=[
   "algorithm": "Vigenere",
   "title": "Empty text is rejected",
   "text": "",
-  "key": "LEMON",
+  "key": "CAIRO",
   "op": "encrypt",
   "expected": null,
   "expect_error": "text is empty",
@@ -297,19 +297,19 @@ window.PY_CASES=[
   "id": "V8",
   "algorithm": "Vigenere",
   "title": "Empty keyword is rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": "",
   "op": "encrypt",
   "expected": null,
   "expect_error": "keyword is empty",
-  "actual": "Rejected: The keyword is empty. Enter a word such as LEMON.",
+  "actual": "Rejected: The keyword is empty. Enter a word such as CAIRO.",
   "passed": true
  },
  {
   "id": "V9",
   "algorithm": "Vigenere",
   "title": "Keyword with a digit is rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": "KEY1",
   "op": "encrypt",
   "expected": null,
@@ -321,7 +321,7 @@ window.PY_CASES=[
   "id": "V10",
   "algorithm": "Vigenere",
   "title": "Keyword with a space is rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": "KEY WORD",
   "op": "encrypt",
   "expected": null,
@@ -333,7 +333,7 @@ window.PY_CASES=[
   "id": "V11",
   "algorithm": "Vigenere",
   "title": "Keyword with a symbol is rejected",
-  "text": "HELLO",
+  "text": "CYBER",
   "key": "KEY!",
   "op": "encrypt",
   "expected": null,

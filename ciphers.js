@@ -42,10 +42,10 @@
 
   function validateVigenereKey(keyText) {
     var key = pyStrip(keyText);
-    if (!key) throw new CipherError("The keyword is empty. Enter a word such as LEMON.");
+    if (!key) throw new CipherError("The keyword is empty. Enter a word such as CAIRO.");
     for (var i = 0; i < key.length; i++) {
       var ch = key[i];
-      if (ch === " ") throw new CipherError("The keyword must not contain spaces.\nUse a single word, for example LEMON.");
+      if (ch === " ") throw new CipherError("The keyword must not contain spaces.\nUse a single word, for example CAIRO.");
       if (!isLetter(ch)) throw new CipherError("The keyword must contain English letters only.\nThe character '" + ch + "' is not allowed.");
     }
     return key.toUpperCase();
@@ -67,7 +67,7 @@
   }
   function vigenere(text, key, decrypt) {
     key = String(key).toUpperCase();
-    if (!key) throw new CipherError("The keyword is empty. Enter a word such as LEMON.");
+    if (!key) throw new CipherError("The keyword is empty. Enter a word such as CAIRO.");
     var shifts = Array.from(key).map(letterIndex), out = "", i = 0;
     for (var ch of text) {
       if (isLetter(ch)) { var s = shifts[i % shifts.length]; if (decrypt) s = -s; out += shiftLetter(ch, s); i++; } else out += ch;
