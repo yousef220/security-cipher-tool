@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/banner.png" alt="Encryption & Decryption Tool" width="100%"></p>
-
 # Encryption & Decryption Tool
 
 **A tool that encrypts and decrypts text with the Affine cipher and the Vigenère cipher, with key validation, error handling and 26 tests.**
