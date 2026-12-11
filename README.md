@@ -11,7 +11,7 @@ CSE241 Security of Information Systems · Course Project, Option 1 · New Mansou
 | Team member |
 |---|
 | Yousef Mohamed Elsayed |
-| Mohamed Hassan Elmowafy |
+| Mohammad Hassan El_Mowaffi |
 | Ibrahim Qamh |
 | Ahmed Abdelaziz |
 
@@ -80,5 +80,5 @@ Affine and Vigenère are classical ciphers for learning. Affine has only 312 key
 
 ## Team
 
-Yousef Mohamed Elsayed · Mohamed Hassan Elmowafy · Ibrahim Qamh · Ahmed Abdelaziz
+Yousef Mohamed Elsayed · Mohammad Hassan El_Mowaffi · Ibrahim Qamh · Ahmed Abdelaziz
 New Mansoura University
